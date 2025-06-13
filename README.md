@@ -32,23 +32,6 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=surajsahu&show_icons=true&theme=tokyonight" alt="surajsahu stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=surajsahu&theme=tokyonight" alt="surajsahu streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surajsahu&layout=compact&theme=tokyonight" />
-</p>
-
----
 
 ### 🔗 Let's Connect
 
@@ -57,7 +40,7 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <!-- Optional LinkedIn -->
-  <!-- <a href="https://www.linkedin.com/in/surajsahu/" target="_blank">
+  <a href="https://www.linkedin.com/in/suraj-sahu-30b2041a0/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a> -->
+  </a>
 </p>
