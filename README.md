@@ -65,9 +65,6 @@
   <img src="https://raw.githubusercontent.com/surajsahu011/surajsahu011/output/snake.svg" width="100%" alt="Snake eating my GitHub contributions" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/surajsahu011/surajsahu011/output/snake.svg" width="100%" alt="Snake eating my GitHub contributions" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7A59,50:2A9D8F,100:10243E&height=120&section=footer" width="100%" alt="" />
