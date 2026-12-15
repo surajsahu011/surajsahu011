@@ -60,7 +60,14 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=surajsahu011&bg_color=10243E&color=F6F2E7&title_color=FFC145&line=5CC8BE&point=FF7A59&area_color=2A9D8F&area=true&hide_border=true&radius=12" width="100%" alt="GitHub contribution graph" />
 </p>
 
-<!-- SNAKE -->
+<h2>🐍 Contribution Snake</h2>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/surajsahu011/surajsahu011/output/snake.svg" width="100%" alt="Snake eating my GitHub contributions" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/surajsahu011/surajsahu011/output/snake.svg" width="100%" alt="Snake eating my GitHub contributions" />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7A59,50:2A9D8F,100:10243E&height=120&section=footer" width="100%" alt="" />
